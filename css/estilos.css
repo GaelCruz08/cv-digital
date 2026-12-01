@@ -1,0 +1,539 @@
+/* ===== ESTILOS CV DIGITAL - José Gael Cruz Avilés ===== */
+
+/* ----- variables de colores y fuentes ----- */
+:root {
+  --fondo: #faf6ea;
+  --blanco: #fffdf5;
+  --arena: #e9dfc4;
+  --borde: #ddd3ba;
+  --texto: #2e2b26;
+  --gris: #6b6458;
+  --azul: #3d5a6c;
+  --azul-oscuro: #2c4352;
+  --fuente-titulos: Georgia, "Times New Roman", serif;
+  --fuente-texto: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+/* ----- generales ----- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--fuente-texto);
+  line-height: 1.6;
+  color: var(--texto);
+  background-color: var(--fondo);
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--fuente-titulos);
+  line-height: 1.2;
+}
+
+h1 {
+  font-size: 2rem;
+}
+
+h2 {
+  font-size: 1.6rem;
+  margin-bottom: 16px;
+}
+
+h3 {
+  font-size: 1.15rem;
+  margin-bottom: 8px;
+}
+
+p + p {
+  margin-top: 16px;
+}
+
+ul {
+  list-style: none;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+a {
+  color: var(--azul);
+}
+
+a:hover {
+  color: var(--azul-oscuro);
+}
+
+.contenedor {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding-left: 16px;
+  padding-right: 16px;
+}
+
+.texto-suave {
+  color: var(--gris);
+}
+
+.texto-pequeno {
+  font-size: 0.875rem;
+}
+
+/* ----- encabezado y menu ----- */
+.encabezado {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background-color: var(--blanco);
+  border-bottom: 1px solid var(--borde);
+}
+
+.encabezado-contenido {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding-top: 16px;
+  padding-bottom: 16px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--fuente-titulos);
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: var(--texto);
+  text-decoration: none;
+}
+
+.logo-iniciales {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  background-color: var(--azul);
+  color: var(--blanco);
+  font-size: 0.9rem;
+}
+
+.menu ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.menu a {
+  display: block;
+  padding: 5px 14px;
+  border: 1px solid var(--borde);
+  border-radius: 20px;
+  font-size: 0.9rem;
+  color: var(--texto);
+  text-decoration: none;
+}
+
+.menu a:hover {
+  background-color: var(--arena);
+}
+
+/* pagina en la que estoy */
+.menu a.activo {
+  background-color: var(--azul);
+  border-color: var(--azul);
+  color: var(--blanco);
+}
+
+/* ----- contenido ----- */
+.principal {
+  padding-top: 40px;
+  padding-bottom: 60px;
+}
+
+.seccion {
+  margin-top: 40px;
+}
+
+.cabecera-pagina {
+  padding-bottom: 24px;
+  border-bottom: 1px solid var(--borde);
+}
+
+.cabecera-pagina p {
+  margin-top: 8px;
+  color: var(--gris);
+  font-size: 1.05rem;
+}
+
+/* ----- botones ----- */
+.boton,
+.boton-secundario {
+  display: inline-block;
+  padding: 10px 22px;
+  border: 2px solid var(--azul);
+  border-radius: 10px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.boton {
+  background-color: var(--azul);
+  color: var(--blanco);
+}
+
+.boton:hover {
+  background-color: var(--azul-oscuro);
+  color: var(--blanco);
+}
+
+.boton-secundario {
+  color: var(--azul);
+}
+
+.boton-secundario:hover {
+  background-color: var(--arena);
+}
+
+/* ----- tarjetas ----- */
+.tarjeta {
+  padding: 24px;
+  background-color: var(--blanco);
+  border: 1px solid var(--borde);
+  border-top: 4px solid var(--azul);
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.06);
+}
+
+.rejilla {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+}
+
+/* lista con puntitos azules */
+.lista li {
+  position: relative;
+  padding-left: 18px;
+  margin-bottom: 5px;
+}
+
+.lista li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 10px;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: var(--azul);
+}
+
+.etiquetas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.etiqueta {
+  padding: 3px 12px;
+  border-radius: 20px;
+  background-color: var(--arena);
+  font-size: 0.875rem;
+}
+
+.estado {
+  display: inline-block;
+  margin-bottom: 8px;
+  padding: 1px 10px;
+  border: 1px solid var(--azul);
+  border-radius: 20px;
+  color: var(--azul);
+  font-size: 0.8rem;
+  font-weight: bold;
+}
+
+.aviso {
+  padding: 24px;
+  border: 2px dashed var(--borde);
+  border-radius: 10px;
+  color: var(--gris);
+}
+
+/* ----- inicio ----- */
+.presentacion {
+  display: flex;
+  flex-direction: column-reverse;
+  gap: 40px;
+}
+
+.presentacion-saludo {
+  color: var(--gris);
+  font-size: 1.1rem;
+}
+
+.presentacion-carrera {
+  margin-top: 8px;
+  font-weight: bold;
+  color: var(--azul);
+}
+
+.presentacion-frase {
+  margin-top: 16px;
+  font-size: 1.1rem;
+}
+
+.presentacion-botones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.foto {
+  width: 240px;
+  height: 240px;
+  margin: 0 auto;
+  border-radius: 50%;
+  border: 6px solid var(--blanco);
+  box-shadow: 0 0 0 2px var(--borde);
+  overflow: hidden;
+}
+
+.foto img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.acceso {
+  display: block;
+  color: var(--texto);
+  text-decoration: none;
+}
+
+.acceso:hover {
+  color: var(--texto);
+  background-color: var(--fondo);
+}
+
+.acceso h3 {
+  color: var(--azul);
+}
+
+.acceso-flecha {
+  display: inline-block;
+  margin-top: 8px;
+  font-weight: bold;
+  color: var(--azul);
+}
+
+/* ----- formacion (linea de tiempo) ----- */
+.linea-tiempo {
+  position: relative;
+  padding-left: 40px;
+  list-style: none;
+}
+
+.linea-tiempo::before {
+  content: "";
+  position: absolute;
+  left: 9px;
+  top: 8px;
+  bottom: 8px;
+  width: 3px;
+  background-color: var(--borde);
+}
+
+.linea-tiempo-item {
+  position: relative;
+  margin-bottom: 24px;
+}
+
+.linea-tiempo-item::before {
+  content: "";
+  position: absolute;
+  left: -37px;
+  top: 26px;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background-color: var(--azul);
+  border: 3px solid var(--fondo);
+}
+
+.periodo {
+  font-size: 0.9rem;
+  font-weight: bold;
+  color: var(--gris);
+}
+
+/* ----- logros (idiomas) ----- */
+.idioma {
+  margin-bottom: 16px;
+}
+
+.idioma-encabezado {
+  display: flex;
+  justify-content: space-between;
+}
+
+.nivel {
+  height: 10px;
+  margin-top: 5px;
+  border-radius: 10px;
+  background-color: var(--arena);
+}
+
+.nivel-relleno {
+  height: 100%;
+  border-radius: 10px;
+  background-color: var(--azul);
+}
+
+.nivel-nativo {
+  width: 100%;
+}
+
+.nivel-basico {
+  width: 30%;
+}
+
+.tarjeta .texto-pequeno {
+  margin-bottom: 8px;
+}
+
+/* ----- portafolio ----- */
+.tarjeta-proyecto {
+  overflow: hidden;
+  background-color: var(--blanco);
+  border: 1px solid var(--borde);
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.06);
+}
+
+.tarjeta-proyecto img {
+  width: 100%;
+  border-bottom: 1px solid var(--borde);
+}
+
+.tarjeta-proyecto-cuerpo {
+  padding: 24px;
+}
+
+.tarjeta-proyecto-cuerpo p {
+  margin-bottom: 10px;
+}
+
+.tarjeta-proyecto-cuerpo p + p {
+  margin-top: 0;
+}
+
+.dato-proyecto {
+  font-size: 0.95rem;
+}
+
+.dato-proyecto strong {
+  color: var(--azul);
+}
+
+/* ----- pie de pagina ----- */
+.pie {
+  padding: 30px 0;
+  border-top: 1px solid var(--borde);
+  background-color: var(--blanco);
+  font-size: 0.9rem;
+  color: var(--gris);
+  text-align: center;
+}
+
+.pie p + p {
+  margin-top: 5px;
+}
+
+/* ===== TABLETA ===== */
+@media (min-width: 768px) {
+  .contenedor {
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+
+  h1 {
+    font-size: 2.6rem;
+  }
+
+  .principal {
+    padding-top: 60px;
+  }
+
+  .rejilla-2,
+  .rejilla-3,
+  .rejilla-4 {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* ===== COMPUTADORA ===== */
+@media (min-width: 1024px) {
+  .encabezado-contenido {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  h1 {
+    font-size: 3rem;
+  }
+
+  .presentacion {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .foto {
+    width: 300px;
+    height: 300px;
+    margin: 0;
+    flex-shrink: 0;
+  }
+
+  .rejilla-3 {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+
+  .rejilla-4 {
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+  }
+}
+
+/* ----- enlaces del pie (LinkedIn y correo) ----- */
+.pie-enlaces {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px 24px;
+  margin-bottom: 10px;
+}
+
+.pie-enlaces a {
+  font-weight: 600;
+}
+
+/* ----- pagina 404 ----- */
+.no-encontrada {
+  text-align: center;
+  padding: 40px 0;
+}
+
+.no-encontrada .presentacion-botones {
+  justify-content: center;
+}
